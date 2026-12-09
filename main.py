@@ -2,7 +2,7 @@
 """One Instant Noodle Pack, One Genius Upgrade.
 
 Writes the single best real-world upgrade for a packet of instant noodles
-to /output/entry.txt. The text is one sentence, 169 characters (Python len),
+to /output/entry.txt. The text is one sentence, 167 characters (Python len),
 ASCII only, inside the 1-180 gate. The program validates the entry before
 writing (non-empty, non-blank, ASCII, single line, 1-180 chars) and verifies
 the written file round-trips byte-identical.
@@ -10,7 +10,7 @@ the written file round-trips byte-identical.
 import os
 
 ENTRY = (
-    "Crack a jammy soft-boiled egg over the steaming noodles and watch its "
+    "Crack a jammy soft-boiled egg over the steaming noodles and let its "
     "molten golden yolk spill into the broth, turning a cheap packet silky, "
     "rich, and restaurant-worthy."
 )
